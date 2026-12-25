@@ -1,0 +1,246 @@
+import type { GuideArticle } from "../../lib/guides";
+
+const article: GuideArticle = {
+  slug: "pet-sitting-waiver-sms-and-pos-stack-2026",
+  locale: "en",
+  title: "2026 Pet Sitting, Waiver, SMS & POS Total Stack Cost Guide",
+  metaTitle: "2026 Pet Sitting, Waiver, SMS & POS Software Cost Guide",
+  metaDescription:
+    "Compare verified 2026 USD pricing for Time To Pet, Precise Petcare, PetPocketbook, Scout for Pets, Pet Sitter Plus, DoTimely, digital waivers, SMS reminders, POS, and scheduling tools across 1 to 50 staff.",
+  kicker: "Total Stack Pricing",
+  publishedDate: "2026-12-25",
+  readMinutes: 13,
+  summary:
+    "Choosing pet sitting and dog walking software starts with one pricing fork: whether a vendor charges per active staff seat, by team headcount bracket, or via a flat fee paired with a percentage client service fee. Across the 131 verified non-clinical listings in PawToucanet (57 modeled commercial and freemium USD rate cards, 17 clean-SPDX open-source projects, and 57 quote-only platforms), software costs diverge sharply as a roster grows from 1 solo walker to 25 or 50 sitters. Adding digital waivers, SMS reminders, phone lines, route optimization, counter POS, and accounting typically doubles the base sitting subscription. Informational software pricing reference only. Not veterinary medical advice, animal vaccination or health certification, kennel licensing or zoning legal advice, boarding liability waiver legal advice, insurance underwriting, or PCI-DSS sign-off.",
+  sections: [
+    {
+      id: "scope-and-disclaimer",
+      heading: "1. Scope, Catalog Snapshot, and Mandatory Non-Clinical Disclaimer",
+      paragraphs: [
+        "Informational software pricing reference only. Not veterinary medical advice, animal vaccination or health certification, kennel licensing or zoning legal advice, boarding liability waiver legal advice, insurance underwriting, or PCI-DSS sign-off. Every price, seat formula, submission allowance, and URL below comes directly from publicly published vendor pricing pages verified on 2026-12-25 inside PawToucanet.",
+        "This guide covers non-clinical business operations software for solo dog walkers, drop-in pet sitting agencies, overnight home sitters, and multi-staff neighborhood care teams that also rely on digital liability waivers, SMS reminders, front-desk messaging, point-of-sale checkout, route planning, and bookkeeping. PawToucanet tracks 131 verified 1:1 catalog items in total: 37 commercial vendors, 20 freemium vendors, 17 clean-SPDX open-source repositories, and 57 quote-only live platforms. By operational category, the directory lists 22 walking-sitting entries, 46 waivers-pos entries, 23 grooming-salon entries, 23 boarding-daycare entries, and 17 oss-pet-ops entries.",
+        "In the walking-sitting category specifically, 8 vendors publish verified USD pricing formulas covered in detail here (6 core pet sitting and dog walking platforms plus 2 route optimization tools), while additional established platforms across the broader pet care market remain quote-only without public USD rate tables, including DogBizPro, PetDesk, PetExec, PocketSuite, PawsAdmin, GroomSoft, Savvy Pet Spa, and Shelterluv. Buyers evaluating quote-only systems should request written active-staff rules, payment processing schedules, and SMS overage tables before signing an annual agreement.",
+        "Because PawToucanet strictly covers non-clinical pet care workflows, none of the products modeled here replace licensed veterinary records, vaccination verification certificates, statutory kennel licenses, local zoning approvals, attorney-reviewed liability waivers, commercial insurance underwriting, or formal PCI-DSS compliance validation. When a shelter or intake operator considers open-source options such as sheltermanager/asm3 alongside sitting or boarding tools, it is listed strictly for non-clinical intake, kennel tracking, and adoption workflows with medical and vaccination modules disabled.",
+      ],
+      bullets: [
+        "57 modeled commercial and freemium vendors with public 2026 USD rate cards (plus 17 open-source projects modeled at $0 software license = 74 total modeled entries).",
+        "Core pet sitting sample includes Time To Pet, Precise Petcare, PetPocketbook, Scout for Pets, Pet Sitter Plus, and DoTimely.",
+        "Adjacent stack modules span waivers and e-signatures (Smartwaiver, WaiverForever, Docusign, PandaDoc), SMS and phones (SimpleTexting, SlickText, Quo (OpenPhone), Dialpad, Nextiva), POS and gateways (Square POS, Authorize.net), and ops add-ons.",
+        "Taxes, card processing percentages not printed on public pricing sheets, hardware readers, carrier A2P fees, insurance, and bookkeeping labor are excluded from modeled totals.",
+      ],
+    },
+    {
+      id: "walking-sitting-pricing-models",
+      heading: "2. Core Pet Sitting and Dog Walking Pricing Models Compared",
+      paragraphs: [
+        "Six core pet sitting and dog walking platforms in the PawToucanet catalog publish clear USD rate formulas, and they represent four distinct pricing structures. DoTimely uses a low-entry tier-plus-user model starting at $15/mo for 1 user plus $10 per additional staff member. Scout for Pets and Pet Sitter Plus also use base-plus-active-staff billing, while Time To Pet uses a higher base-plus-active-staff structure that tapers steeply after 25 active sitters. Precise Petcare avoids per-seat billing entirely by grouping agencies into fixed headcount brackets with a 5% annual discount.",
+        "PetPocketbook stands apart from all five competitors by charging a flat $25/mo billed monthly ($23.75/mo billed annually) with unlimited staff, paired with a 5% default client service fee. On paper, unlimited seats look like the cheapest deal in the industry as soon as you hire a second walker. In practice, revenue-linked service fees scale directly with client booking volume rather than headcount, which reverses the winner once monthly billings cross a surprisingly modest threshold.",
+        "Two standalone route optimization tools complement the walking-sitting roster when a team handles dense midday dog-walking clusters or mobile drop-in loops. OptimoRoute charges per driver ($35.10/driver/mo annual Lite, $44.10/driver/mo annual Pro, with a monthly example of $49/driver). Routific offers a free tier up to 100 stops/mo and a flat $150/mo plan covering up to 1,000 stops with no per-driver fees, making it dramatically simpler to budget once you manage 5 or more drivers.",
+        "Note one critical contract nuance when comparing active-staff vendors: pricing formulas apply differently to seasonal helpers, part-time holiday sitters, and admin coordinators. Confirm whether an inactive or seasonal walker still counts toward the current billing cycle, and verify whether annual plans lock you into pre-paid seats before December peak volume cools down in January.",
+      ],
+      table: {
+        caption: "Table 1. Verified 2026 USD Rate Cards for Core Pet Sitting, Dog Walking & Route Tools",
+        headers: ["Vendor", "Pricing Model", "Annual Rate (Eff. / Mo)", "Monthly List Rate", "Published Structure & Key Limits"],
+        rows: [
+          ["Time To Pet", "Tier + active staff", "$40 base + $16/staff", "$40 base + $16/staff", "Team: $40/mo + $16/active staff (first 25, then $5/user); Lite $25/mo ($250/yr); Solo $50/mo ($500/yr)"],
+          ["Precise Petcare", "Staff bracket", "$19.00/mo (Solo, 5% off)", "$20.00/mo (Solo)", "5% annual discount; 2-5 $45, 6-10 $90, 11-20 $160, 21-30 $200, 31-50 $250, 51-100 $315, 101+ $390/mo"],
+          ["PetPocketbook", "Flat + service fee", "$23.75/mo", "$25.00/mo", "Unlimited staff included; 5% default client service fee applies"],
+          ["Scout for Pets", "Tier + active staff", "$33 solo; $33 + $15/staff", "$39 solo; $39 + $18/staff", "Solo $33/mo annual ($39 mo); Team $33 + $15/active staff annual ($39 + $18/staff mo)"],
+          ["Pet Sitter Plus", "Tier + active staff", "$24 base + $13/staff", "$24 base + $13/staff", "Team $24/mo base + $13/active staff (e.g., 2 staff = $50/mo); Solo plan $30/mo"],
+          ["DoTimely", "Tier + extra user", "$15.00/mo (1 user)", "$15.00/mo (1 user)", "Pro starts at $15/mo including 1 user + $10 per additional staff member"],
+          ["OptimoRoute", "Per driver", "$35.10/driver/mo", "$49.00/driver/mo", "Lite $35.10/driver/mo annual; Pro $44.10/driver/mo annual; monthly example $49/driver"],
+          ["Routific", "Flat stop tier", "$150.00/mo", "$150.00/mo", "Free up to 100 stops/mo; flat $150/mo up to 1,000 stops with no per-driver fees"],
+        ],
+      },
+    },
+    {
+      id: "staff-scaling-breakpoints",
+      heading: "3. Active-Staff vs Staff-Bracket Inflection Points (1 to 50 Sitters)",
+      paragraphs: [
+        "Modeling pure monthly subscription charges across 1 to 50 active staff exposes three major cost inflection points that catch growing dog-walking agencies off guard. First, for a solo operator (1 person), dedicated solo tiers beat team formulas on almost every platform. DoTimely starts at $15/mo, Precise Petcare Solo costs $20/mo ($19/mo effective with the 5% annual discount), Time To Pet Lite runs $25/mo ($250/yr, or $20.83/mo effective) while Time To Pet Solo is $50/mo ($500/yr, or $41.67/mo effective), Pet Sitter Plus Solo is $30/mo, and Scout for Pets Solo is $33/mo annual ($39 monthly). Applying the Time To Pet Team formula to 1 person yields $56/mo, which explains why solo owners should evaluate Lite or Solo tiers first.",
+        "Second, between 2 and 10 active staff, bracket pricing creates dramatic step jumps that reward staying just inside the top of a band—and penalize hiring a single extra part-time walker across a boundary. In Precise Petcare at monthly list prices, adding a 6th walker moves the bill from $45/mo (2-5 bracket) to $90/mo (6-10 bracket), doubling the base subscription overnight (+$45/mo for one person). Hiring an 11th sitter pushes the bill from $90/mo to $160/mo (+$70/mo). Even with those jumps, Precise Petcare remains significantly less expensive than Time To Pet Team at 5 staff ($45 list / $42.75 annual vs $120), 10 staff ($90 / $85.50 vs $200), and 20 staff ($160 / $152.00 vs $360).",
+        "Third, between 25 and 50 active staff, linear per-seat plans diverge violently. Time To Pet Team charges $16 per active staff member for the first 25 staff ($40 + $400 = $440/mo), then drops the marginal seat rate to just $5/user for staff 26 and above—so 30 staff cost $465/mo and 50 staff cost $565/mo. Contrast that with Scout for Pets Team, where the absence of a volume taper lifts 50 staff to $783/mo on annual billing ($33 + 50 × $15) or $939/mo on monthly billing ($39 + 50 × $18). Pet Sitter Plus climbs steadily to $674/mo at 50 staff ($24 + 50 × $13), and DoTimely reaches $505/mo at 50 staff ($15 + 49 × $10). Meanwhile, Precise Petcare caps 31-50 staff at $250/mo monthly list ($237.50/mo with the 5% annual discount)—less than half of Time To Pet Team and less than one-third of Scout for Pets annual.",
+        "Smart operators also compare OptimoRoute versus Routific at the driver level. Because OptimoRoute bills $35.10/driver/mo on annual Lite billing, 4 drivers cost $140.40/mo and 5 drivers cost $175.50/mo—meaning Routific flat pricing ($150/mo for up to 1,000 stops with no per-driver fees) breaks even right around 4 to 5 drivers if total monthly stops stay inside 1,000.",
+      ],
+      table: {
+        caption: "Table 2. Modeled Base Subscription Cost (USD/mo) by Active Staff Count (Excludes Client Service & Card Fees)",
+        headers: ["Active Staff", "Time To Pet Team*", "Precise Petcare (List / Ann.)", "PetPocketbook (Excl. 5% fee)", "Scout for Pets (Ann. / Mo.)", "Pet Sitter Plus", "DoTimely Pro"],
+        rows: [
+          ["1 (Solo)", "$56 (or Lite $25 / Solo $50)", "$20.00 / $19.00", "$23.75 / $25.00", "$33 / $39 (Solo)", "$30 (Solo)", "$15"],
+          ["2", "$72", "$45.00 / $42.75", "$23.75 / $25.00", "$63 / $75", "$50", "$25"],
+          ["3", "$88", "$45.00 / $42.75", "$23.75 / $25.00", "$78 / $93", "$63", "$35"],
+          ["5", "$120", "$45.00 / $42.75", "$23.75 / $25.00", "$108 / $129", "$89", "$55"],
+          ["6", "$136", "$90.00 / $85.50", "$23.75 / $25.00", "$123 / $147", "$102", "$65"],
+          ["10", "$200", "$90.00 / $85.50", "$23.75 / $25.00", "$183 / $219", "$154", "$105"],
+          ["11", "$216", "$160.00 / $152.00", "$23.75 / $25.00", "$198 / $237", "$167", "$115"],
+          ["20", "$360", "$160.00 / $152.00", "$23.75 / $25.00", "$333 / $399", "$284", "$205"],
+          ["25", "$440", "$200.00 / $190.00", "$23.75 / $25.00", "$408 / $489", "$349", "$255"],
+          ["30", "$465", "$200.00 / $190.00", "$23.75 / $25.00", "$483 / $579", "$414", "$305"],
+          ["50", "$565", "$250.00 / $237.50", "$23.75 / $25.00", "$783 / $939", "$674", "$505"],
+        ],
+      },
+      bullets: [
+        "Table footnote: *Time To Pet Team formula ($40 + $16/staff up to 25, then $5/user) is shown for direct scaling comparison; 1-person operators would normally select Lite ($25/mo, $250/yr) or Solo ($50/mo, $500/yr).",
+        "Scout for Pets shows dedicated Solo pricing at 1 staff ($33/mo annual, $39 monthly) and Team pricing ($33 + $15/staff annual; $39 + $18/staff monthly) from 2 staff onward.",
+        "Precise Petcare annual effective column reflects the published 5% annual discount applied to each monthly bracket.",
+        "PetPocketbook appears flat in base subscription only; add the 5% default client service fee whenever evaluating true total cost of ownership.",
+      ],
+    },
+    {
+      id: "petpocketbook-service-fee-math",
+      heading: "4. The 5% Default Client Service Fee: Breakeven Math vs Fixed SaaS",
+      paragraphs: [
+        "Flat-fee-plus-percentage software looks irresistible to early-stage or seasonal businesses because base overhead stays low during slow months. Yet the published 5% default client service fee inside PetPocketbook means someone—either the pet owner at checkout or the business owner absorbing the margin—pays $50 per $1,000 of client billing volume before counting separate processing terms. Whether a fee is labeled a client service fee or deducted from payouts, it shapes price competitiveness in local neighborhood markets.",
+        "Comparing PetPocketbook ($25/mo monthly or $23.75/mo annual plus 5% default client service fee) against Time To Pet Team reveals how quickly gross volume overtakes fixed seats. For a 1-person operation comparing PetPocketbook ($23.75 annual) against the Time To Pet Team formula ($56), the $32.25 difference equals 5% of just $645/mo in billed services. At 5 active staff ($120 vs $23.75 = $96.25 gap), the breakeven point is only $1,925/mo across the entire 5-person team—less than $400 per sitter. Even at 20 active staff ($360 vs $23.75 = $336.25 gap), breakeven arrives at $6,725/mo in total agency bookings.",
+        "To place percentage pricing alongside a published standalone payment gateway rate card, look at Authorize.net in the PawToucanet catalog: $25/mo gateway fee plus 2.9% + $0.30 per card transaction (or $0.10 gateway-only). On an illustrative $10,000/mo agency volume split across 200 visits averaging $50 per ticket, Authorize.net totals $25 + $290 + $60 = $375.00/mo combined gateway and card cost. By comparison, $23.75/mo plus a 5% client service fee equals $523.75/mo—a $148.75/mo gap before assuming whether card processing sits inside or on top of the service fee. Square POS publishes subscription software tiers ($0/loc/mo Free, $49/loc/mo Plus, $149/loc/mo Premium), while its per-transaction processing rates are outside PawToucanet rate sheet text and must be verified directly with Square.",
+        "That math does not mean PetPocketbook is a poor choice for every team. Very small seasonal operations, part-time weekend sitters, or agencies whose local clients willingly pay a clearly displayed checkout service fee may prefer predictable $23.75–$25.00/mo software overhead with unlimited staff accounts. Established agencies pushing $15,000 to $80,000 per month in recurring dog walks usually save far more by paying a fixed bracket (like Precise Petcare) or active-staff fee (like Time To Pet, DoTimely, or Pet Sitter Plus) paired with negotiated direct merchant processing.",
+      ],
+      table: {
+        caption: "Table 3. PetPocketbook 5% Default Client Service Fee Breakeven vs Time To Pet Team (Annual vs Monthly Base)",
+        headers: ["Active Staff", "Time To Pet Team (Mo.)", "PetPocketbook Ann. Base", "Monthly Gap (TTP - PPB)", "5% Fee Breakeven Volume (Ann.)", "5% Fee Breakeven Volume (Mo. $25)"],
+          rows: [
+          ["1 (vs TTP Team formula)", "$56.00", "$23.75", "$32.25", "$645 / mo", "$620 / mo"],
+          ["2", "$72.00", "$23.75", "$48.25", "$965 / mo", "$940 / mo"],
+          ["5", "$120.00", "$23.75", "$96.25", "$1,925 / mo", "$1,900 / mo"],
+          ["10", "$200.00", "$23.75", "$176.25", "$3,525 / mo", "$3,500 / mo"],
+          ["20", "$360.00", "$23.75", "$336.25", "$6,725 / mo", "$6,700 / mo"],
+        ],
+      },
+      bullets: [
+        "Illustrative $10,000/mo check (200 tickets × $50): Authorize.net published gateway + card formula = $25 + (2.9% × $10,000) + (200 × $0.30) = $375.00/mo.",
+        "Same $10,000/mo volume under PetPocketbook annual base + 5% default client service fee = $23.75 + $500.00 = $523.75/mo (verify contract wording on whether card fees are bundled or separate).",
+        "Always check whether your local client base tolerates a checkout service fee; client churn from visible surcharges can exceed software savings.",
+      ],
+    },
+    {
+      id: "waivers-sms-and-comms",
+      heading: "5. Digital Waivers, SMS Alerts, and Front-Desk Communications Stack",
+      paragraphs: [
+        "Core pet sitting software rarely satisfies every agency need for signed liability releases, high-volume pickup or arrival SMS campaigns, email newsletters, and shared front-desk phone lines. Inside the 46 waivers-pos listings tracked by PawToucanet, buyers typically combine one digital waiver tool, one SMS messaging provider (if not bundled), and one dedicated phone or shared inbox platform.",
+        "Digital waiver tools divide into submission-capped kiosk/form tools and per-seat e-signature platforms. Smartwaiver bills annually by monthly-equivalent waiver volume: Basic $210/yr ($17.50/mo effective, or $22 monthly) for 100 waivers, Starter $575/yr ($47.92/mo effective, or $60 monthly) for 300 waivers, and Business $1,580/yr ($131.67/mo effective, or $160 monthly) for 1,000 waivers. WaiverForever prices flat plans—Essential $19/mo, Standard $39/mo, Scale $129/mo—with the first 50 submissions included and $5 per additional 50 submissions. General e-signature suites such as Docusign (Personal $11/mo or $132/yr; Standard $30/user/mo annual; Business Pro $45/user/mo annual) and PandaDoc (Free 5 docs/mo; Starter $19/seat/mo annual or $35 monthly; Business $49/seat/mo annual or $65 monthly) suit B2B commercial accounts, landlord pet-care contracts, or custom staff agreements better than high-volume intake waivers.",
+        "For SMS arrival updates and seasonal reminders, check message allowances and per-message add-ons carefully. SimpleTexting starts from $33.20/mo billed yearly ($398.40/yr) for 6,000 annual SMS credits (an average of 500 credits/mo). SlickText scales by predictable monthly volume: $29/mo (500 SMS), $49/mo (1,000), $79/mo (2,000), $129/mo (3,500), and $169/mo (5,000). By comparison, dedicated grooming platforms in the adjacent PawToucanet catalog show how bundled SMS compares: Pawfinity charges $0.05 down to $0.035 per message, Paw Partner sells an SMS pack at $10.99/mo, and MoeGo bundles 200 SMS inside Basic ($49/mo) and 900 SMS inside Growth ($99/mo/van). For email reminders and newsletters, Brevo runs Starter $9/mo ($97/yr, $8.08/mo effective) or Standard $18/mo ($194/yr), while Mailchimp offers Free up to 250 contacts, Essentials $13/mo, Standard $20/mo, and Premium $350/mo.",
+        "Separating business phone numbers from personal sitter cell phones reduces key-holder risk when staff leave. Quo (OpenPhone) lists Starter at $15/user/mo annual ($19 monthly) and Business at $23/user/mo annual ($33 monthly). Nextiva starts at Go $10/user/mo (Business $25, CX $75), while Dialpad Voice Essentials runs $39/user/mo (Advanced $59, Contact Center $89). For shared client email and live chat support, Crisp charges flat workspace pricing (Mini $45/mo, Essentials $95/mo), Help Scout bills $25/user/mo annual ($30 monthly; Plus $45/$54), and Zendesk starts at Support Team $19/agent/mo annual (Suite Team $55, Suite Pro $115).",
+      ],
+      table: {
+        caption: "Table 4. Verified 2026 USD Rate Cards for Digital Waivers, SMS, Email, Phone & Support Tools",
+        headers: ["Vendor", "Function", "Annual Eff. / Mo.", "Monthly List", "Key Allowances & Tier Details"],
+        rows: [
+          ["Smartwaiver", "Digital waivers", "$17.50 / mo", "$22.00 / mo", "Basic $210/yr (100 waivers); Starter $575/yr ($60 mo, 300); Business $1,580/yr ($160 mo, 1,000)"],
+          ["WaiverForever", "Digital waivers", "$39.00 / mo (Std)", "$39.00 / mo (Std)", "Essential $19/mo, Standard $39/mo, Scale $129/mo; 50 submissions incl., then $5 per 50"],
+          ["Docusign", "E-signature", "$11.00 / mo", "$11.00 / mo", "Personal $11/mo ($132/yr); Standard $30/user/mo ann.; Business Pro $45/user/mo ann."],
+          ["PandaDoc", "E-signature", "$19.00 / seat / mo", "$35.00 / seat / mo", "Free 5 docs/mo; Starter $19/seat ann. ($35 mo); Business $49/seat ann. ($65 mo)"],
+          ["SimpleTexting", "SMS reminders", "$33.20 / mo", "$33.20 / mo", "$398.40/yr billed yearly for 6,000 annual SMS credits"],
+          ["SlickText", "SMS reminders", "$29.00 / mo", "$29.00 / mo", "$29 (500 SMS), $49 (1k), $79 (2k), $129 (3.5k), $169 (5k) pickup reminders"],
+          ["Brevo", "Email marketing", "$8.08 / mo", "$9.00 / mo", "Starter $9/mo or $97/yr ($8.08/mo eff.); Standard $18/mo or $194/yr"],
+          ["Mailchimp", "Email marketing", "$13.00 / mo", "$13.00 / mo", "Free 250 contacts; Essentials $13/mo; Standard $20/mo; Premium $350/mo"],
+          ["Quo (OpenPhone)", "Business phone", "$15.00 / user / mo", "$19.00 / user / mo", "Starter $15/user/mo ann. ($19 mo); Business $23/user/mo ann. ($33 mo)"],
+          ["Nextiva", "Front-desk phone", "$10.00 / user / mo", "$10.00 / user / mo", "Go $10/user/mo; Business $25/user/mo; CX $75/user/mo"],
+          ["Dialpad", "Business phone", "$39.00 / user / mo", "$39.00 / user / mo", "Voice Essentials $39/user/mo; Advanced $59; Contact Center $89"],
+          ["Crisp", "Shared chat inbox", "$45.00 / mo", "$45.00 / mo", "Flat workspace pricing: Mini $45/mo and Essentials $95/mo"],
+          ["Help Scout", "Support inbox", "$25.00 / user / mo", "$30.00 / user / mo", "Standard $25/user/mo ann. ($30 mo); Plus $45/user/mo ann. ($54 mo)"],
+          ["Zendesk", "Support tickets", "$19.00 / agent / mo", "$19.00 / agent / mo", "Support Team $19/agent/mo ann.; Suite Team $55; Suite Pro $115"],
+        ],
+      },
+    },
+    {
+      id: "pos-routing-and-ops-stack",
+      heading: "6. Counter POS, Shift Scheduling, Accounting, and Self-Hosted Alternatives",
+      paragraphs: [
+        "Beyond client booking and messaging, multi-staff sitting businesses accumulate small monthly subscriptions for card checkout, shift scheduling, bookkeeping, SOP documentation, equipment tracking, and meet-and-greet booking. Adding five $10 to $30 tools quietly inflates monthly overhead by $100 or more, especially when billed per seat.",
+        "For point-of-sale checkout and retail add-ons such as leashes or treats, Square POS offers Free ($0/loc/mo), Plus ($49/loc/mo), and Premium ($149/loc/mo). For online merchant gateway billing, Authorize.net lists $25/mo plus 2.9% + $0.30 per card transaction (or $0.10 gateway-only). For meet-and-greet scheduling links before formal onboarding, solo operators can use free tiers on Calendly (Free; Standard $10/seat/mo; Teams $16/seat/mo), Cal.com (Free individuals; Teams $12/user/mo; Organizations $28/user/mo), or Setmore (Free up to 4 users; Pro $5/user/mo annual, $12 monthly), while Acuity Scheduling starts at $16/mo annual ($20 monthly) and SavvyCal Basic starts at $10/user/mo annual ($12 monthly).",
+        "Once a team passes 8 to 10 walkers, staff scheduling and bookkeeping move out of spreadsheets. When I Work lists Essentials at $2.50/user/mo (Pro $5, Premium $8), Deputy starts at Core $5/user/mo (Ops $6.50, Pro $9), and Homebase offers a Free tier for 1 location with 10 or fewer staff (Essentials $30/loc/mo, All-in-One $120/loc/mo). For accounting, Xero US post-promo list pricing stands at Early $27/mo, Growing $59/mo, and Established $97/mo. Automation glue via Zapier costs $0 for 100 tasks/mo, Professional from $19.99/mo annual, and Team from $69/mo.",
+        "Back-office records and key/lockbox tracking add optional layers: Notion (Free personal; Plus $10/seat/mo; Business $20/seat/mo), Airtable (Team $20/user/mo annual; Business $45/user/mo annual), Slack (Free 90-day history; Pro $7.25/user/mo annual, $8.75 monthly; Business+ $15), Sortly (Free 100 items; Advanced $24/mo annual, $49 monthly; Ultra $74/$149), Shelf Cloud (Free 1 user unlimited assets; Team $15.83/mo or $190/yr; Scale $30.83/mo or $370/yr), Snipe-IT Hosted ($33.33/mo effective annual / $39.99 monthly), MaintainX (Basic $20/user/mo annual, $25 monthly; Pro $65/$75), UpKeep (Essential $24/user/mo; Premium $55/user/mo), and Linear (Free 2 teams / 250 issues; Basic $10/user/mo annual). Marketing sites run on Framer (Basic $10/mo yearly; Pro $30/mo yearly) or Webflow (Basic $15/mo yearly; CMS $25/mo yearly). Technically inclined teams can also substitute clean-SPDX $0-license open-source apps—such as DocuSeal for waivers, listmonk for email, FreeScout for shared support, and Snipe-IT self-hosted for asset tags—detailed in our companion open-source audit guide.",
+      ],
+      bullets: [
+        "Verify whether your pet sitting platform natively replaces standalone waivers, SMS, and scheduling before stacking third-party seats.",
+        "Audit dormant seats monthly: one forgotten $20–$30/user/mo tool across 5 seasonal sitters wastes $1,200–$1,800 per year.",
+        "Keep payment card data strictly inside hosted PCI-validated checkout pages; this pricing guide is never a PCI-DSS compliance sign-off.",
+        "Review waiver templates with local legal counsel rather than relying on default software sample text.",
+      ],
+    },
+    {
+      id: "total-stack-scenarios",
+      heading: "7. Five Modeled Monthly Total Stack Budgets (Solo to 25 Staff)",
+      paragraphs: [
+        "To translate standalone vendor prices into realistic monthly budgets, Table 5 assembles five complete non-clinical pet sitting technology stacks using annual monthly-equivalent published USD rates verified on 2026-12-25. Every figure reflects software subscriptions only; variable card processing fees, SMS overages above plan caps, hardware readers, sales tax, insurance, and staff labor are excluded.",
+        "At the solo stage, keeping software lean matters far more than brand prestige. Combining DoTimely Pro ($15/mo), Smartwaiver Basic ($17.50/mo eff. on $210/yr), and Square POS Free ($0/loc/mo) delivers bookings, 100 annual-equivalent waiver capacity (note Smartwaiver Basic allowance is 100 waivers per period—verify exact renewal period with vendor before purchasing), and counter/mobile checkout for $32.50/mo. Swapping DoTimely for Time To Pet Lite ($250/yr = $20.83/mo eff.) lifts the solo total to $38.33/mo while moving onto a widely used pet sitting brand.",
+        "At 5 active staff, moving to Precise Petcare 2-5 bracket ($42.75/mo with 5% annual discount), Smartwaiver Starter ($47.92/mo eff. on $575/yr for 300 waivers), SimpleTexting ($33.20/mo eff. for 6,000 annual SMS credits), Square POS Free ($0), and 1 shared Quo (OpenPhone) Starter line ($15/mo annual) reaches $138.87/mo ($1,666.44/yr). Notice how core sitting software accounts for only 31% of the stack; waivers, SMS, and the phone line drive the other 69%.",
+        "At 10 active staff, vendor structure splits total software spend nearly in two. A cost-optimized stack built on Precise Petcare 6-10 annual ($85.50/mo), WaiverForever Standard ($39/mo), SlickText 1k ($49/mo), Square POS Free ($0), and When I Work Essentials for 10 users ($25/mo) totals $198.50/mo. Upgrading the core platform to Time To Pet Team ($40 + 10 × $16 = $200/mo), doubling SMS volume to SlickText 2k ($79/mo), adding Square POS Plus ($49/loc/mo), keeping WaiverForever Standard ($39/mo), and using Homebase Free (1 location, up to 10 staff, $0) brings the total to $367.00/mo—an annual gap of $2,022.00.",
+        "At 15 to 25 active staff, dispatch automation, accounting, and shift rosters become essential. Our 15-staff route-optimized hybrid stack—Precise Petcare 11-20 annual ($152.00/mo), Routific flat ($150.00/mo for up to 1,000 stops), Smartwaiver Business ($131.67/mo eff.), SlickText 3.5k ($129/mo), Square POS Plus ($49/mo), and Xero Early ($27/mo)—totals $638.67/mo. At 25 staff, Time To Pet Team ($440/mo), Smartwaiver Business ($131.67/mo eff.), SlickText 5k ($169/mo), Square POS Plus ($49/mo), Xero Growing ($59/mo), and Deputy Core for 25 staff ($125/mo) reach $973.67/mo ($11,684.04/yr).",
+      ],
+      table: {
+        caption: "Table 5. Five Modeled Monthly Total Stack Budgets (2026 Annual Monthly-Equivalent USD, Software Only)",
+        headers: ["Stack Profile", "Core Sitting App", "Waivers & SMS", "POS & Front-Desk Ops", "Accounting / Shifts / Routing", "Modeled Total / Mo"],
+        rows: [
+          ["Solo Walker (Lean, 1 staff)", "DoTimely Pro ($15.00)", "Smartwaiver Basic ($17.50) + built-in alerts", "Square POS Free ($0.00)", "Manual / free tier", "$32.50"],
+          ["Solo Walker (TTP Lite, 1 staff)", "Time To Pet Lite ($20.83 eff.)", "Smartwaiver Basic ($17.50)", "Square POS Free ($0.00)", "Manual / free tier", "$38.33"],
+          ["5-Staff Sitting Team", "Precise Petcare 2-5 ann. ($42.75)", "Smartwaiver Starter ($47.92) + SimpleTexting ($33.20)", "Square POS Free ($0.00) + Quo 1 seat ($15.00)", "Homebase Free ($0.00, <=10 staff)", "$138.87"],
+          ["10-Staff Cost-Optimized", "Precise Petcare 6-10 ann. ($85.50)", "WaiverForever Std ($39.00) + SlickText 1k ($49.00)", "Square POS Free ($0.00)", "When I Work Essentials ×10 ($25.00)", "$198.50"],
+          ["10-Staff Time To Pet Stack", "Time To Pet Team ($200.00)", "WaiverForever Std ($39.00) + SlickText 2k ($79.00)", "Square POS Plus ($49.00)", "Homebase Free ($0.00, <=10 staff)", "$367.00"],
+          ["15-Staff Route-Optimized", "Precise Petcare 11-20 ann. ($152.00)", "Smartwaiver Bus. ($131.67) + SlickText 3.5k ($129.00)", "Square POS Plus ($49.00)", "Routific ($150.00) + Xero Early ($27.00)", "$638.67"],
+          ["25-Staff Multi-Shift Agency", "Time To Pet Team ($440.00)", "Smartwaiver Bus. ($131.67) + SlickText 5k ($169.00)", "Square POS Plus ($49.00)", "Deputy Core ×25 ($125.00) + Xero Growing ($59.00)", "$973.67"],
+        ],
+      },
+      bullets: [
+        "All Smartwaiver annual monthly equivalents equal published annual totals divided by 12: Basic $210/12 = $17.50, Starter $575/12 = $47.92, Business $1,580/12 = $131.67.",
+        "Time To Pet Lite annual monthly equivalent equals $250/12 = $20.83/mo; Solo annual monthly equivalent equals $500/12 = $41.67/mo.",
+        "Excluded from Table 5: card processing percentages, SMS overages (e.g., WaiverForever extra $5 per 50 submissions), mobile carrier surcharges, taxes, and payroll.",
+        "Procurement tip: test data export CSVs and double-check cancellation notices before prepaying annual plans on any stacked module.",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Which pet sitting software is cheapest for a solo dog walker in 2026?",
+      a: "Among verified USD rate cards in PawToucanet, DoTimely Pro starts at $15/mo for 1 user, Precise Petcare Solo lists at $20/mo ($19/mo effective with the 5% annual discount), and Time To Pet Lite runs $25/mo ($250/yr, or $20.83/mo effective). PetPocketbook lists at $23.75/mo annual ($25 monthly), though its 5% default client service fee pushes effective cost past fixed-fee options once monthly billed volume crosses roughly $620 to $645 compared with the Time To Pet Team formula.",
+    },
+    {
+      q: "At what headcount does Time To Pet become less expensive per marginal sitter?",
+      a: "On Time To Pet Team pricing ($40/mo base + $16/active staff for the first 25 staff), each added sitter drops from $16/mo to $5/mo starting at staff member 26. That taper keeps 50 active staff at $565/mo, well below Scout for Pets annual ($783/mo) and Pet Sitter Plus ($674/mo), though still above Precise Petcare bracket pricing ($250/mo monthly list or $237.50/mo annual for 31-50 staff).",
+    },
+    {
+      q: "Should a 5-person pet sitting team choose PetPocketbook unlimited staff pricing?",
+      a: "Only if total monthly client billing stays very low or your clients pay the 5% default client service fee directly without hurting retention. Compared with Time To Pet Team at 5 staff ($120/mo), PetPocketbook annual base ($23.75/mo) saves $96.25/mo in base software—an advantage wiped out once monthly volume reaches $1,925/mo at 5%. Verify in writing whether card processing sits inside or on top of that 5% fee.",
+    },
+    {
+      q: "How do Smartwaiver and WaiverForever compare for growing pet sitting agencies?",
+      a: "Smartwaiver prices annual volume brackets at $210/yr ($17.50/mo eff., $22 mo) for 100 waivers, $575/yr ($47.92/mo eff., $60 mo) for 300 waivers, and $1,580/yr ($131.67/mo eff., $160 mo) for 1,000 waivers. WaiverForever starts with Essential $19/mo, Standard $39/mo, and Scale $129/mo, including 50 submissions and charging $5 per extra 50 submissions. Compare your expected waiver renewals carefully before choosing between flat brackets and overage blocks.",
+    },
+    {
+      q: "When does Routific save money over OptimoRoute for dog walking teams?",
+      a: "OptimoRoute bills per driver ($35.10/driver/mo annual Lite; $44.10 Pro; $49/driver monthly example). Routific charges a flat $150/mo up to 1,000 stops with no per-driver fees (and Free up to 100 stops/mo). Once you dispatch 5 drivers on annual billing (5 × $35.10 = $175.50/mo on OptimoRoute Lite), Routific saves money as long as total monthly stops stay within 1,000.",
+    },
+    {
+      q: "Does PawToucanet publish Square POS card processing percentages?",
+      a: "No. PawToucanet records Square POS published software subscription tiers ($0/loc/mo Free, $49/loc/mo Plus, $149/loc/mo Premium) and Authorize.net published gateway and card rates ($25/mo + 2.9% + $0.30 card transaction, or $0.10 gateway-only). Always check Square directly for current card-present, keyed, and invoice processing rates in your region.",
+    },
+    {
+      q: "Can agencies cut waiver and messaging fees with open-source tools?",
+      a: "Yes, if someone on the team can securely host and patch servers. Clean-SPDX repositories audited in PawToucanet such as docuseal (AGPL-3.0), listmonk (AGPL-3.0), freescout (AGPL-3.0), and snipe-it (AGPL-3.0) carry a $0 software license—compared with $39.99/mo monthly ($33.33/mo eff. annual) for Snipe-IT Hosted. Remember that self-hosting shifts hosting bills, TLS updates, backups, SMTP delivery, and security maintenance onto your team.",
+    },
+    {
+      q: "Does this cost guide cover legal liability waivers, kennel licensing, or PCI-DSS compliance?",
+      a: "No. This article is strictly an informational software pricing reference. It does not provide veterinary medical advice, vaccination or health certification, kennel licensing or zoning legal advice, boarding liability waiver legal advice, insurance underwriting, or PCI-DSS sign-off. Consult licensed local professionals before deploying liability waivers or payment flows.",
+    },
+  ],
+  sources: [
+    { label: "Time To Pet Official Pricing", url: "https://www.timetopet.com/pricing" },
+    { label: "Precise Petcare Official Pricing", url: "https://www.precisepetcare.com/pricing/" },
+    { label: "PetPocketbook Official Pricing", url: "https://www.petpocketbook.com/pricing" },
+    { label: "Scout for Pets Official Pricing", url: "https://www.scoutforpets.com/pricing" },
+    { label: "Pet Sitter Plus Official Pricing", url: "https://www.petsitterplus.com/pricing" },
+    { label: "DoTimely Official Pricing", url: "https://dotimely.com/pricing/" },
+    { label: "OptimoRoute Official Pricing", url: "https://optimoroute.com/pricing/" },
+    { label: "Routific Official Pricing", url: "https://www.routific.com/pricing" },
+    { label: "Smartwaiver Official Pricing", url: "https://www.smartwaiver.com/pricing/" },
+    { label: "WaiverForever Official Pricing", url: "https://www.waiverforever.com/pricing" },
+    { label: "SimpleTexting Official Pricing", url: "https://simpletexting.com/pricing/" },
+    { label: "SlickText Official Pricing", url: "https://www.slicktext.com/pricing" },
+    { label: "Square POS Official Pricing", url: "https://squareup.com/us/en/point-of-sale" },
+    { label: "Authorize.net Official Pricing", url: "https://www.authorize.net/sign-up/pricing.html" },
+    { label: "Quo (OpenPhone) Official Pricing", url: "https://www.quo.com/pricing" },
+    { label: "Xero US Pricing Plans", url: "https://www.xero.com/us/pricing-plans/" },
+  ],
+};
+
+export default article;

@@ -1,0 +1,11 @@
+export const PRODUCT_ID = "paw-toucanet-dir";
+export const BRAND_NAME = "PawToucanet";
+export const BRAND_MONOGRAM = "PT";
+export const PROD_HOST = "pawtoucanet.windseed.app";
+export const PROD_ORIGIN = `https://${PROD_HOST}`;
+export const WINDSEED_ORIGIN = "https://windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const PRO_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_STAFF = 4;
+export const DEFAULT_BOOKINGS = 300;

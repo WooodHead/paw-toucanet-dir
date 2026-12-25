@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "paw-toucanet-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "paw-toucanet-dir-dev",
+      "routes": [
+        {
+          "pattern": "pawtoucanet-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "5e4d800426450f908af17273716f6318"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "paw-toucanet-dir-db-dev",
+          "database_id": "d5283a52-0044-4ea8-ae79-03276a0dadcf"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "paw-toucanet-dir",
+      "routes": [
+        {
+          "pattern": "pawtoucanet.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "49 23 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "5e4d800426450f908af17273716f6318"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "paw-toucanet-dir-db",
+          "database_id": "6de3173b-bcaa-4bdc-bb8c-a9172d662636"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

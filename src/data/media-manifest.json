@@ -1,0 +1,788 @@
+{
+  "pawfinity": {
+    "logo": "/media/items/logos/pawfinity.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pawfinity.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "groomer-io": {
+    "logo": "/media/items/logos/groomer-io.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/groomer-io.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "moego": {
+    "logo": "/media/items/logos/moego.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/moego.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "daysmart-pet": {
+    "logo": "/media/items/logos/daysmart-pet.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/daysmart-pet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pawpartner": {
+    "logo": "/media/items/logos/pawpartner.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pawpartner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "groomsoft": {
+    "logo": "/media/items/logos/groomsoft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/groomsoft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petexec": {
+    "logo": "/media/items/logos/petexec.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petexec.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "groomore": {
+    "logo": "/media/items/logos/groomore.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/groomore.jpg",
+    "previewSource": "og-image"
+  },
+  "savvypetspa": {
+    "logo": "/media/items/logos/savvypetspa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/savvypetspa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "glossgenius-pt": {
+    "logo": "/media/items/logos/glossgenius-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/glossgenius-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mangomint-pt": {
+    "logo": "/media/items/logos/mangomint-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mangomint-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vagaro-pt": {
+    "logo": "/media/items/logos/vagaro-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vagaro-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-appts-pt": {
+    "logo": "/media/items/logos/square-appts-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-appts-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "goldie-pt": {
+    "logo": "/media/items/logos/goldie-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/goldie-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pocket-suite-pt": {
+    "logo": "/media/items/logos/pocket-suite-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pocket-suite-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "acuity-pt": {
+    "logo": "/media/items/logos/acuity-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/acuity-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "setmore-pt": {
+    "logo": "/media/items/logos/setmore-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/setmore-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "savvycal-pt": {
+    "logo": "/media/items/logos/savvycal-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/savvycal-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cal-com-pt": {
+    "logo": "/media/items/logos/cal-com-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cal-com-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "booksy-pt": {
+    "logo": "/media/items/logos/booksy-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/booksy-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "schedulicity-pt": {
+    "logo": "/media/items/logos/schedulicity-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/schedulicity-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zenoti-pt": {
+    "logo": "/media/items/logos/zenoti-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zenoti-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gingr": {
+    "logo": "/media/items/logos/gingr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gingr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "revelationpets": {
+    "logo": "/media/items/logos/revelationpets.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/revelationpets.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "calendly-pt": {
+    "logo": "/media/items/logos/calendly-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendly-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "propetware": {
+    "logo": "/media/items/logos/propetware.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/propetware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kennelconnection": {
+    "logo": "/media/items/logos/kennelconnection.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kennelconnection.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "runloyal": {
+    "logo": "/media/items/logos/runloyal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/runloyal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petboss": {
+    "logo": "/media/items/logos/petboss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petboss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kennelbooker": {
+    "logo": "/media/items/logos/kennelbooker.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kennelbooker.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pawpalace": {
+    "logo": "/media/items/logos/pawpalace.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pawpalace.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petresort": {
+    "logo": "/media/items/logos/petresort.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petresort.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paws-admin": {
+    "logo": "/media/items/logos/paws-admin.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paws-admin.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "k9-sky": {
+    "logo": "/media/items/logos/k9-sky.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/k9-sky.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pethotel-pro": {
+    "logo": "/media/items/logos/pethotel-pro.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pethotel-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petkey": {
+    "logo": "/media/items/logos/petkey.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petkey.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dogbizpro": {
+    "logo": "/media/items/logos/dogbizpro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dogbizpro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petdesk-pt": {
+    "logo": "/media/items/logos/petdesk-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petdesk-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "barkleigh": {
+    "logo": "/media/items/logos/barkleigh.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/barkleigh.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petstorepro": {
+    "logo": "/media/items/logos/petstorepro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petstorepro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "checkfront-pt": {
+    "logo": "/media/items/logos/checkfront-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/checkfront-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bookeo-pt": {
+    "logo": "/media/items/logos/bookeo-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookeo-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rezdy-pt": {
+    "logo": "/media/items/logos/rezdy-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rezdy-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petloves": {
+    "logo": "/media/items/logos/petloves.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petloves.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "timetopet": {
+    "logo": "/media/items/logos/timetopet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/timetopet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "precisepetcare": {
+    "logo": "/media/items/logos/precisepetcare.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/precisepetcare.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "adoptapet": {
+    "logo": "/media/items/logos/adoptapet.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/adoptapet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "scout": {
+    "logo": "/media/items/logos/scout.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/scout.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petpocketbook": {
+    "logo": "/media/items/logos/petpocketbook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petpocketbook.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "petsitterplus": {
+    "logo": "/media/items/logos/petsitterplus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/petsitterplus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dotimely": {
+    "logo": "/media/items/logos/dotimely.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dotimely.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wag-pt": {
+    "logo": "/media/items/logos/wag-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wag-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shelterluv": {
+    "logo": "/media/items/logos/shelterluv.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shelterluv.jpg",
+    "previewSource": "og-image"
+  },
+  "pet-sitter-pro": {
+    "logo": "/media/items/logos/pet-sitter-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pet-sitter-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pawshake": {
+    "logo": "/media/items/logos/pawshake.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pawshake.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "meowtel": {
+    "logo": "/media/items/logos/meowtel.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/meowtel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trustedhousesitters": {
+    "logo": "/media/items/logos/trustedhousesitters.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trustedhousesitters.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "holidog": {
+    "logo": "/media/items/logos/holidog.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/holidog.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gudog": {
+    "logo": "/media/items/logos/gudog.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gudog.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "care-pet": {
+    "logo": "/media/items/logos/care-pet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/care-pet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sittercity-pt": {
+    "logo": "/media/items/logos/sittercity-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sittercity-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "optimoroute-pt": {
+    "logo": "/media/items/logos/optimoroute-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/optimoroute-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "routific-pt": {
+    "logo": "/media/items/logos/routific-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/routific-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "circuit-pt": {
+    "logo": "/media/items/logos/circuit-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/circuit-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onfleet-pt": {
+    "logo": "/media/items/logos/onfleet-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onfleet-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "whistle-pt": {
+    "logo": "/media/items/logos/whistle-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/whistle-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "barkbox-biz": {
+    "logo": "/media/items/logos/barkbox-biz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/barkbox-biz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartwaiver-pt": {
+    "logo": "/media/items/logos/smartwaiver-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/smartwaiver-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiverforever-pt": {
+    "logo": "/media/items/logos/waiverforever-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waiverforever-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "puppford": {
+    "logo": "/media/items/logos/puppford.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/puppford.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "otterwaiver-pt": {
+    "logo": "/media/items/logos/otterwaiver-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/otterwaiver-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-pt": {
+    "logo": "/media/items/logos/pandadoc-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandadoc-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docusign-pt": {
+    "logo": "/media/items/logos/docusign-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docusign-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiversign-pt": {
+    "logo": "/media/items/logos/waiversign-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waiversign-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropbox-sign-pt": {
+    "logo": "/media/items/logos/dropbox-sign-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropbox-sign-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "authnet-pt": {
+    "logo": "/media/items/logos/authnet-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/authnet-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stripe-pt": {
+    "logo": "/media/items/logos/stripe-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stripe-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shopify-pos-pt": {
+    "logo": "/media/items/logos/shopify-pos-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shopify-pos-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clover-pt": {
+    "logo": "/media/items/logos/clover-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clover-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-pos-pt": {
+    "logo": "/media/items/logos/square-pos-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-pos-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xero-pt": {
+    "logo": "/media/items/logos/xero-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xero-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simpletexting-pt": {
+    "logo": "/media/items/logos/simpletexting-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simpletexting-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slicktext-pt": {
+    "logo": "/media/items/logos/slicktext-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slicktext-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "helpscout-pt": {
+    "logo": "/media/items/logos/helpscout-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/helpscout-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zendesk-pt": {
+    "logo": "/media/items/logos/zendesk-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zendesk-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brevo-pt": {
+    "logo": "/media/items/logos/brevo-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/brevo-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailchimp-pt": {
+    "logo": "/media/items/logos/mailchimp-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailchimp-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crisp-pt": {
+    "logo": "/media/items/logos/crisp-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/crisp-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nextiva-pt": {
+    "logo": "/media/items/logos/nextiva-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nextiva-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quo-pt": {
+    "logo": "/media/items/logos/quo-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quo-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dialpad-pt": {
+    "logo": "/media/items/logos/dialpad-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dialpad-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deputy-pt": {
+    "logo": "/media/items/logos/deputy-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/deputy-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quickbooks-pt": {
+    "logo": "/media/items/logos/quickbooks-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quickbooks-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wheniwork-pt": {
+    "logo": "/media/items/logos/wheniwork-pt.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/wheniwork-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "homebase-pt": {
+    "logo": "/media/items/logos/homebase-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homebase-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slack-pt": {
+    "logo": "/media/items/logos/slack-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slack-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "notion-pt": {
+    "logo": "/media/items/logos/notion-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/notion-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "linear-pt": {
+    "logo": "/media/items/logos/linear-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/linear-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "airtable-pt": {
+    "logo": "/media/items/logos/airtable-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/airtable-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zapier-pt": {
+    "logo": "/media/items/logos/zapier-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zapier-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "make-pt": {
+    "logo": "/media/items/logos/make-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/make-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snipeit-hosted-pt": {
+    "logo": "/media/items/logos/snipeit-hosted-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snipeit-hosted-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "framer-pt": {
+    "logo": "/media/items/logos/framer-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/framer-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sortly-pt": {
+    "logo": "/media/items/logos/sortly-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sortly-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "webflow-pt": {
+    "logo": "/media/items/logos/webflow-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/webflow-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "shelf-cloud-pt": {
+    "logo": "/media/items/logos/shelf-cloud-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/shelf-cloud-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maintainx-pt": {
+    "logo": "/media/items/logos/maintainx-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maintainx-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "upkeep-pt": {
+    "logo": "/media/items/logos/upkeep-pt.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/upkeep-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "podium-pt": {
+    "logo": "/media/items/logos/podium-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/podium-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nicejob-pt": {
+    "logo": "/media/items/logos/nicejob-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nicejob-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "birdeye-pt": {
+    "logo": "/media/items/logos/birdeye-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/birdeye-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pipedrive-pt": {
+    "logo": "/media/items/logos/pipedrive-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pipedrive-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "taxjar-pt": {
+    "logo": "/media/items/logos/taxjar-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/taxjar-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "listmonk-oss": {
+    "logo": "/media/items/logos/listmonk-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/listmonk-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "krayin-crm-oss": {
+    "logo": "/media/items/logos/krayin-crm-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/krayin-crm-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docuseal-oss": {
+    "logo": "/media/items/logos/docuseal-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docuseal-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snipe-it-oss": {
+    "logo": "/media/items/logos/snipe-it-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snipe-it-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hubspot-pt": {
+    "logo": "/media/items/logos/hubspot-pt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hubspot-pt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docmost-oss": {
+    "logo": "/media/items/logos/docmost-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docmost-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inventree-oss": {
+    "logo": "/media/items/logos/inventree-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inventree-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "homebox-oss": {
+    "logo": "/media/items/logos/homebox-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homebox-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "killbill-oss": {
+    "logo": "/media/items/logos/killbill-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/killbill-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zammad-oss": {
+    "logo": "/media/items/logos/zammad-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zammad-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freescout-oss": {
+    "logo": "/media/items/logos/freescout-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/freescout-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "solidinvoice-oss": {
+    "logo": "/media/items/logos/solidinvoice-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/solidinvoice-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "plunk-oss": {
+    "logo": "/media/items/logos/plunk-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plunk-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easyappointments-oss": {
+    "logo": "/media/items/logos/easyappointments-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easyappointments-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "librebooking-oss": {
+    "logo": "/media/items/logos/librebooking-oss.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/librebooking-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "asm3-oss": {
+    "logo": "/media/items/logos/asm3-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/asm3-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "seatsurfing-oss": {
+    "logo": "/media/items/logos/seatsurfing-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/seatsurfing-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "classroombookings-oss": {
+    "logo": "/media/items/logos/classroombookings-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/classroombookings-oss.jpg",
+    "previewSource": "live-screenshot"
+  }
+}
