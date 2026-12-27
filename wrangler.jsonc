@@ -47,6 +47,10 @@
         {
           "pattern": "pawtoucanet.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "pawtoucanet-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
